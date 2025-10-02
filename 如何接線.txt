@@ -1,0 +1,10 @@
+tsl2591光感測器：nodemcu
+vin:3v3
+gnd:gnd
+sda:D2
+scl:D1
+
+motor:nodemcu
++:vin
+-:gnd
+訊號:D3
